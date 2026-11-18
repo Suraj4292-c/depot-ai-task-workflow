@@ -1,0 +1,14 @@
+{
+  "name": "depot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Depot - an AI-assisted task workflow board (React + Express + SQLite)",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server"
+  },
+  "devDependencies": { "concurrently": "^9.0.1" }
+}
