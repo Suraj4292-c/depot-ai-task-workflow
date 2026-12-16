@@ -18,7 +18,7 @@ npm install
 cp .env.example server/.env     # optional: add ANTHROPIC_API_KEY
 npm run dev                     # API :3001, web :5173
 ```
-Open http://localhost:5173 and create an account.
+Open https://depot-ai-task-workflow.vercel.app and create an account. (live Demo)
 
 Production (single deployable): `npm run build && NODE_ENV=production JWT_SECRET=... npm start`, then open http://localhost:3001.
 
